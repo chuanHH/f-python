@@ -1,0 +1,18 @@
+{
+    "dewei": {
+        "username": "dewei",
+        "role": "admin",
+        "active": true,
+        "create_time": 1763911803.390665,
+        "update_time": 1763912029.706701,
+        "gifts": []
+    },
+    "xiaomi": {
+        "username": "xiaomi",
+        "role": "normal",
+        "active": true,
+        "create_time": 1764044346.257163,
+        "update_time": 1764045137.7385862,
+        "gifts": []
+    }
+}

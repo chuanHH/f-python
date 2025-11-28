@@ -1,0 +1,41 @@
+{
+    "level1": {
+        "level1": {
+            "糖豆": {
+                "name": "糖豆",
+                "count": 1000
+            }
+        },
+        "level2": {
+            "iphone10": {
+                "name": "iphone10",
+                "count": 1
+            },
+            "iphone11": {
+                "name": "iphone11",
+                "count": 100
+            }
+        },
+        "level3": {}
+    },
+    "level2": {
+        "level1": {},
+        "level2": {},
+        "level3": {
+            "ipad": {
+                "name": "ipad",
+                "count": 1
+            }
+        }
+    },
+    "level3": {
+        "level1": {},
+        "level2": {},
+        "level3": {}
+    },
+    "level4": {
+        "level1": {},
+        "level2": {},
+        "level3": {}
+    }
+}
